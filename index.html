@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ADD THIS BUTTON HERE -->
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+    <h1>🎓 Student Management System</h1>
+        <!-- Input Section -->
+    <div class="form">
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="roll" placeholder="Enter Roll No">
+        <button onclick="addData()">Add Student</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search by name" onkeyup="searchData()" class="search">
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+</div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+<!-- EDIT POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3>Edit Student</h3>
+
+        <input type="text" id="editName" placeholder="Enter Name">
+        <input type="text" id="editRoll" placeholder="Enter Roll">
+
+        <br><br>
+        <button onclick="updateData()">Update</button>
+        <button onclick="closePopup()">Cancel</button>
+    </div>
+</div>
+
+</body>
+</html>
